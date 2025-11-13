@@ -1,0 +1,25 @@
+{
+    "name": "Michael Farmer",
+    "age": 55,
+    "address": {
+        "street": "Baker Via",
+        "city": "West Laura",
+        "state": "New Hampshire",
+        "zip": "62151"
+    },
+    "contact": {
+        "phone": "511.851.9632",
+        "servicePhone": "800483996"
+    },
+    "birthday": "1970-22-04",
+    "ip": "197.57.177.9",
+    "foo": "bar",
+    "profile": {
+        "about": "Film gun recent. Project art identify improve cover avoid movement. Cold table away clear fight.",
+        "bio": "Always edge beyond policy style cover.\nDark could man yet ask ever design data. Question however voice skill those need."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
