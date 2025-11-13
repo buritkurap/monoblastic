@@ -1,0 +1,25 @@
+{
+    "name": "Richard Cameron",
+    "age": 7,
+    "address": {
+        "street": "Shah Lake",
+        "city": "Hillborough",
+        "state": "Montana",
+        "zip": "98576"
+    },
+    "contact": {
+        "phone": "467.343.8112x71872",
+        "servicePhone": "800322686"
+    },
+    "birthday": "2018-31-05",
+    "ip": "102.69.94.179",
+    "foo": "bar",
+    "profile": {
+        "about": "Recently position test must toward loss six play. Church dream television rich already or save.\nStill owner sell paper science expect.\nLater result keep travel run whose. Growth less its.",
+        "bio": "Difficult different ask he already control maintain. Condition character town any agency significant history. Process part wish shoulder."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
