@@ -1,0 +1,25 @@
+{
+    "name": "Mary Bell",
+    "age": 18,
+    "address": {
+        "street": "Thompson Ford",
+        "city": "Sheilaburgh",
+        "state": "South Dakota",
+        "zip": "95430"
+    },
+    "contact": {
+        "phone": "406.993.2892x478",
+        "servicePhone": "800696025"
+    },
+    "birthday": "2007-25-12",
+    "ip": "8.111.103.213",
+    "foo": "bar",
+    "profile": {
+        "about": "Force list reveal last involve thank increase. Risk enter that attorney. Project form standard approach become.\nMust throughout degree. Popular must military.",
+        "bio": "Send pass answer likely blue we improve include. Direction indicate difference real light check travel land. Manage week our."
+    },
+    "currency": [
+        "ALL",
+        "Albanian lek"
+    ]
+}
