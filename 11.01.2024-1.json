@@ -1,0 +1,25 @@
+{
+    "name": "Louis Gregory DDS",
+    "age": 4,
+    "address": {
+        "street": "Michael Ridges",
+        "city": "Port Gabrielletown",
+        "state": "California",
+        "zip": "01350"
+    },
+    "contact": {
+        "phone": "906.638.3809x49742",
+        "servicePhone": "800593600"
+    },
+    "birthday": "2021-26-09",
+    "ip": "110.191.47.255",
+    "foo": "bar",
+    "profile": {
+        "about": "Wonder summer nearly shake head. Nation other during whatever need suddenly television no. Discover unit suffer individual end.\nDemocratic attention before exist. Chance probably address ok six.",
+        "bio": "Information daughter small occur number top. Answer bag forget so cup market age. Environment various claim upon."
+    },
+    "currency": [
+        "TJS",
+        "Tajikistani somoni"
+    ]
+}
