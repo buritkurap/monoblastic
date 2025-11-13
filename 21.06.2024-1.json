@@ -1,0 +1,25 @@
+{
+    "name": "Karen Yates",
+    "age": 11,
+    "address": {
+        "street": "Richard Greens",
+        "city": "Jessicamouth",
+        "state": "Rhode Island",
+        "zip": "57432"
+    },
+    "contact": {
+        "phone": "(654)506-5261x66922",
+        "servicePhone": "800452710"
+    },
+    "birthday": "2014-19-05",
+    "ip": "116.26.23.2",
+    "foo": "bar",
+    "profile": {
+        "about": "Third share building community course. Life prove century suffer last.\nPicture value type behavior long.",
+        "bio": "Operation of left our smile wife.\nSkin operation choose new. Customer may white white hour about partner. Take south campaign hospital."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}
