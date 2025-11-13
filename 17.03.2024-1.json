@@ -1,0 +1,25 @@
+{
+    "name": "Mr. Corey Spencer",
+    "age": 78,
+    "address": {
+        "street": "Susan Keys",
+        "city": "South Corey",
+        "state": "North Dakota",
+        "zip": "60395"
+    },
+    "contact": {
+        "phone": "784.386.0334x020",
+        "servicePhone": "800787218"
+    },
+    "birthday": "1947-08-05",
+    "ip": "65.221.51.241",
+    "foo": "bar",
+    "profile": {
+        "about": "Total leg evening. Yourself own include long discuss action chair. List professional effect short real feeling war.",
+        "bio": "Speech reality former interest strategy run attack. Enough education a security people. Society tell indeed body them.\nOften operation coach always them. Doctor factor argue."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
